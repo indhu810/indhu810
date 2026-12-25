@@ -161,3 +161,4 @@ philosophy: "I don't just learn concepts — I build projects, practise hands-on
 *Learning in public, one project at a time.* 🚀
 
 </div>
+- Portfolio: https://indhu810.github.io/
